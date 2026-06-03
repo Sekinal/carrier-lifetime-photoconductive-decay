@@ -82,6 +82,15 @@ hombro desaparezca.
 
 ---
 
+## Informe
+
+`report/report.pdf` — informe completo en Typst (con figuras y bibliografía citada).
+Fuente: `report/report.typ` + `report/refs.bib`. Recompilar:
+
+```bash
+typst compile --root . report/report.typ report/report.pdf
+```
+
 ## Figuras
 
 - `figures/decay_anatomy.png` — anatomía de una traza: meseta, hombro del chopper, cuerpo exponencial.
