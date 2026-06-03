@@ -1,0 +1,4 @@
+n points: 45 good / 49 total
+tau range: 245-384 us (median 319)
+Arrhenius Ea = -54.2 meV (tau0=4482.3 us, R2=0.415)
+shoulder = 162 +/- 9 us; corr(shoulder,T)=-0.34
